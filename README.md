@@ -33,7 +33,8 @@ Here are more details of the contents of this repository:
       - complex-systems-topic-network-communities-rev.png
       - complex-systems-topic-network-communities-rev.pdf
 
+====
 More technical details and discussions can be found in the following paper:
-   * Sayama, H. (2025). Updating the complex systems keyword diagram using collective feedback and latest literature data. In Proc. Complex Networks 2025. [arxiv version](https://arxiv.org/abs/2509.11997)
+   * Sayama, H. (2025). Updating the complex systems keyword diagram using collective feedback and latest literature data. In *Proc. Complex Networks 2025*. [arxiv version](https://arxiv.org/abs/2509.11997)
 
 Questions? Comments? Email sayama@binghamton.edu
