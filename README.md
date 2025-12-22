@@ -3,6 +3,8 @@
 
 <img src="complex-systems-topic-network-rev.png" alt="Complex Systems Topic Network" width=400 align="right" />
 
+**New (12/21/2025): An interative visualization is now available [here](https://bingdev.binghamton.edu/sayama/complex-systems-topic-network-interactive.html)!**
+
 This repository provides the data and the Mathematica codes I used to generate the complex systems topic network (as of December 2024), which is a long-overdue update of the [complex systems keyword diagram](https://en.wikipedia.org/wiki/File:Complex_systems_organizational_map.jpg) which I generated back in 2010. In so doing, I have collected information about relevant keywords from the following multiple sources:
    * (a) collective feedback posted on several social media (Twitter/X, Facebook, LinkedIn, and Mastodon; more than 130 responses were received) (e.g., [link](https://x.com/HirokiSayama/status/1605664684962619394))
    * (b) several recent reference books on complex systems- and network science-related topics
